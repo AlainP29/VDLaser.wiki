@@ -1,5 +1,9 @@
 # Release
 
+v0.3 Features:
+* jog control (move X, Y, Z, Feed rate and Step)
+* keyboard
+
 v0.2 Features:
 * grbl commands
 * build info
