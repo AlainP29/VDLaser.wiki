@@ -2,7 +2,9 @@
 
 v0.3 Features:
 * jog control (move X, Y, Z, Feed rate and Step)
+* file
 * keyboard
+* laser control
 
 v0.2 Features:
 * grbl commands
