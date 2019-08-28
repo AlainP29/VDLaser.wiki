@@ -1,7 +1,9 @@
 Welcome to the VDGrbl wiki!
 # VDGrbl
-VDGrbl is a simple serial communication tool build in WPF C# (VS2017), MVVM Light pattern and NLog.
-It is used to control motion machine (Arduino + Grbl) with Grbl and G-code commands. It is still under development.
+VDGrbl is a simple serial communication tool build in WPF C#, MVVM Light pattern and NLog.
+It is used to control 2 axis CNC motion machine (Arduino + Grbl0.9) with G-code commands. 
 
 ![Screenshot v0.2](https://github.com/AlainP29/VDGrbl/blob/master/VDGrbl/Skins/Images/VDGrbl_V03.jpg
 )
+
+It is still under development.
