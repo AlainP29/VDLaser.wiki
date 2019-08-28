@@ -2,7 +2,7 @@
 
 v0.3 Features:
 * jog control (move X, Y, Z, Feed rate and Step)
-* file
+* load file
 * keyboard
 * laser control
 
