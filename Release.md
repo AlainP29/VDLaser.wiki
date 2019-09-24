@@ -5,6 +5,7 @@ v0.3 Features:
 * load file
 * keyboard
 * laser control
+* homing
 
 v0.2 Features:
 * grbl commands
