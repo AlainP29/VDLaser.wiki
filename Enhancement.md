@@ -2,5 +2,5 @@
 
 List of possible enhancements
 * laser image in B/W
-* homing
-* Grbl1.1 features...
+* show G-code image
+* Grbl 1.1 jogging...
