@@ -19,3 +19,4 @@ v0.1 Features:
 * basic com port settings
 * write/read data
 * logger (c:/temp)
+* Grbl 0.9
