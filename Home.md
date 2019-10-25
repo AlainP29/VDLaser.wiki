@@ -5,5 +5,3 @@ It is used to control 2 axis CNC motion laser machine (Arduino + Grbl) with G-co
 
 ![Screenshot v0.2](https://github.com/AlainP29/VDGrbl/blob/master/VDGrbl/Skins/Images/VDGrbl_V03B.jpg
 )
-
-It is still under development. All comments are welcome.
