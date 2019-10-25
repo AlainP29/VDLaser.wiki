@@ -1,4 +1,4 @@
-# Port settings:
+# Port settings
 
 * Select the COM port (click refresh if needed)
 * The default baud rate is 115200 (Grbl v1.1)
@@ -8,7 +8,7 @@ By default the machine is in "Alarm" state.
 Home the machin (button Homing) or reset/unlock if homing is not available.
 Laser, Jogging, File and Grbl settings windows are now available.
 
-# Machine control:
+# Machine control
 * Home : start homing the machine.
 * H1&H2 : Two pre-defined positions (set by G28.1 and G30.1 in Grbl settings window).
 * Pause/Resume: stop/restart sending g-code data.
@@ -38,7 +38,7 @@ Laser, Jogging, File and Grbl settings windows are now available.
 * Start/Stop sending file (transfer speed = slow, normal, fast and Ultrafast)
 * total lines, buffer state, progress bar and total time.
 
-# Grbl settings
+# Settings
 ## Command
 * Grbl Real time and settings commands
 * Grbl version and build information
