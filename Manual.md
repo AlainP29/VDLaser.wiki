@@ -5,18 +5,18 @@
 * Press "Connect" button to start (or "Disconnect" to close connection)
 
 By default the machine is in "Alarm" state.
-Home the machin (button Homing) or eset/unlock if homing is not available.
+Home the machin (button Homing) or reset/unlock if homing is not available.
 Laser, Jogging, File and Grbl settings windows are now available.
 
 # Machine control:
 * Home : start homing the machine.
-* H1&H2 : Two pre-defined positions can be set by G28.1 and G30.1 in Grbl settings window.
-* Pause/Resume: stop/restart sending g-code file.
+* H1&H2 : Two pre-defined positions (set by G28.1 and G30.1 in Grbl settings window).
+* Pause/Resume: stop/restart sending g-code data.
 * STOP : reset the machine.
-* Unlock the machine after a reset (positiok n is unknown).
+* Unlock the machine after a reset (position is unknown).
 
 # Console
-* Shows lines sent and received + machine state and settings if Verbose is selected.
+* Shows sent/received data + machine state and settings if Verbose is selected.
 * Clear : clear console data, file, drawing and settings.
 
 # Jogging
