@@ -1,30 +1,32 @@
 # Port settings:
 
-* Select the serial port (click refresh if needed)
-* The default baud rate is 115200
-* Press "Connect" button (or "Disconnect" to close connection)
+* Select the COM port (click refresh if needed)
+* The default baud rate is 115200 (Grbl v1.1)
+* Press "Connect" button to start (or "Disconnect" to close connection)
 
-The machin is in "Alarm" state.
-Home the machin (button Homing).
+By default the machine is in "Alarm" state.
+Home the machin (button Homing) or eset/unlock if homing is not available.
 Laser, Jogging, File and Grbl settings windows are now available.
 
 # Machine control:
 * Home : start homing the machine.
-* Two pre-defined positions set by G28.1 and G30.1 in Grbl settings.
+* H1&H2 : Two pre-defined positions can be set by G28.1 and G30.1 in Grbl settings window.
 * Pause/Resume: stop/restart sending g-code file.
-* STOP to RESET the machine.
-* Unlock the machine after a reset.
+* STOP : reset the machine.
+* Unlock the machine after a reset (positiok n is unknown).
 
-# Data console
-* Shows lines sent and received + machine state if Verbose is selected.
-* Clear data button
+# Console
+* Shows lines sent and received + machine state and settings if Verbose is selected.
+* Clear : clear console data, file, drawing and settings.
 
 # Jogging
 ## Send data
-* Send data: send command line (example G1 X10 Y-5 F300) or use Macros to store lines of commands
-## Jog controle
-* Select speed and step and move X,Y
-* Select keyboard to use keypad: Home <5>
+* Send : send command line (example G1 X10 Y-5 F300) or use Macros M1,M2,M3 and M4 to store lines of commands.
+## Jog
+* Move X-Y
+* Select speed (max 2000) and step.
+* Select keyboard to use keypad: Home position is <5> and arrows to move.
+* Select metric (or inch).
 ## Laser
 * Power ON/Off (Only 2500 mW laser is available)
 * Power in % (100% = 2500mW)
@@ -33,16 +35,12 @@ Laser, Jogging, File and Grbl settings windows are now available.
 ## G-Code file
 * Load file (extension .txt, gcode, ngc, nc and cnc)
 * Gcode is edited in textbox
-* Start/Stop sending file (transfer speed = slow, normal and fast)
-* It shows the number of remaining and sent lines + progress bar
+* Start/Stop sending file (transfer speed = slow, normal, fast and Ultrafast)
+* total lines, buffer state, progress bar and total time.
 
 # Grbl settings
 ## Command
 * Grbl Real time and settings commands
-## Infos
-* Grbl build information
+* Grbl version and build information
 ## Setting
-* First refresh and then load Grbl settings of Arduino
-
-# Laser image
-* Load image (not in yet)
+* Refresh : show settings (command $$).
