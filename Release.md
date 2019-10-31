@@ -1,12 +1,12 @@
 # Release
 
 v0.3 Features:
-* jog control (move X, Y, Z, Feed rate and Step)
+* jog control (move X, Y, Z, Feed rate & Step)
 * load file
 * keyboard
 * laser control
 * homing
-* Grbl 1.1
+* Grbl v1.1h compatibility
 
 v0.2 Features:
 * grbl commands
