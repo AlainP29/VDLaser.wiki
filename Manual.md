@@ -37,7 +37,8 @@ Laser, Jogging, File and Grbl settings windows are now available.
 * Gcode is edited in textbox.
 * Start/Stop sending file (transfer speed = slow, normal, fast and Ultrafast).
 * Total lines, buffer state, progress bar and total time.
-Rq: status report mask should be set to 3 to get buffer state and better control of transfer.
+
+Status report mask should be to get buffer state for a better control of transfer file.
 
 # Settings
 ## Command
@@ -45,4 +46,5 @@ Rq: status report mask should be set to 3 to get buffer state and better control
 * Grbl version and build information
 ## Setting
 * Refresh : show settings (command $$).
-Rq: change settings using "send" button + $10=x value
+
+Change settings by using "send" button (ex $10=3).
