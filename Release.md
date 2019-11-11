@@ -6,7 +6,7 @@ v0.3 Features:
 * keyboard
 * laser control
 * homing
-* Grbl v1.1h compatibility
+* Grbl v1.1 compatibility
 
 v0.2 Features:
 * grbl commands
