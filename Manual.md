@@ -35,7 +35,7 @@ Laser, Jogging, File and Grbl settings windows are now available.
 ## G-Code file
 * Load file (extension .txt, gcode, ngc, nc and cnc)
 * Gcode is edited in textbox.
-* Start/Stop sending file (transfer speed = slow, normal, fast and Ultrafast).
+* Start/Pause/Stop sending file (transfer speed = slow, normal, fast and Ultrafast).
 * Total lines, buffer state, progress bar and total time.
 
 Status report mask should be to get buffer state for a better control of transfer file.
