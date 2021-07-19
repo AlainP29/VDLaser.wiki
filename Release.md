@@ -1,5 +1,8 @@
 # Release
 
+v0.4 Features:
+* compatible .NET Core 3.1
+
 v0.3 Features:
 * jog control (move X, Y, Z, Feed rate & Step)
 * load file
