@@ -5,8 +5,8 @@
 * Press "Connect" button to start (or "Disconnect" to close connection)
 
 By default the machine is in "Alarm" state.
-Home the machine (Home button) or unlock the machine (Reset/Unlock buttons) if homing is not available in Grbl settings.
-Laser, Jogging, File and Grbl settings windows are now available.
+Home the machine (Home button) or if homing is not available in Grbl settings unlock the machine (Reset/Unlock buttons) .
+Laser, Jogging, File and Grbl settings menu are now available.
 
 # Machine control
 * Home : start homing the machine.
